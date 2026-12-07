@@ -16,10 +16,13 @@ from features import TARGETS, get_feature_columns, make_package_dataset
 RANDOM_STATE = 42
 MODEL_PARAMS = {
     "loss": "poisson",
-    "max_iter": 150,
-    "learning_rate": 0.05,
-    "max_depth": 2,
-    "min_samples_leaf": 5,
+    "max_iter": 200,
+    "learning_rate": 0.04,
+    "max_depth": 3,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 8,
+    "l2_regularization": 2.0,
+    "max_features": 0.8,
     "random_state": RANDOM_STATE,
 }
 
